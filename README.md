@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.39.3 · 2026-12-03
+
+Русский
+Aero TV 1.39.3. В Настройках → Подключения → Приложение для Полки выберите Seena, чтобы искать фильмы и сериалы по названию. Список приложений загружается в фоне. Когда главный экран скрыт, Aero освобождает графический кэш.
+
+English
+Aero TV 1.39.3. Choose Seena in Settings → Connections → App for Polka to search for films and shows by title. The app list loads in the background. Aero releases cached graphics when the home screen is hidden.
+
+简体中文
+Aero TV 1.39.3。在“设置 → 连接 → Polka 播放应用”中选择 Seena，即可按片名搜索电影和剧集。应用列表会在后台加载。主屏幕隐藏后，Aero 会释放图形缓存。
+
+한국어
+Aero TV 1.39.3. 설정 → 연결 → Polka용 앱에서 Seena를 선택하면 제목으로 영화와 시리즈를 검색할 수 있습니다. 앱 목록은 백그라운드에서 불러옵니다. 홈 화면이 숨겨지면 Aero가 그래픽 캐시를 비웁니다.
+
+日本語
+Aero TV 1.39.3。「設定 → 接続 → Polka 用アプリ」で Seena を選ぶと、映画やドラマをタイトルで検索できます。アプリ一覧はバックグラウンドで読み込みます。ホーム画面が隠れると、Aero は描画用のキャッシュを解放します。
+
+Español
+Aero TV 1.39.3. Elige Seena en Ajustes → Conexiones → App para Polka para buscar películas y series por título. La lista de aplicaciones se carga en segundo plano. Aero libera la caché gráfica cuando la pantalla de inicio queda oculta.
+
+Deutsch
+Aero TV 1.39.3. Wähle Seena unter Einstellungen → Verbindungen → App für Polka, um Filme und Serien nach Titel zu suchen. Die App-Liste wird im Hintergrund geladen. Aero gibt den Grafikcache frei, wenn der Startbildschirm ausgeblendet wird.
+
+Français
+Aero TV 1.39.3. Choisissez Seena dans Paramètres → Connexions → Appli pour Polka pour rechercher des films et des séries par titre. La liste des applications se charge en arrière-plan. Aero libère le cache graphique lorsque l’écran d’accueil est masqué.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.39.3/AeroTV-1.39.3.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.39.3)
+
 ## Aero TV 1.39.2 · 2026-11-18
 
 Русский
