@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.40.1 · 2026-12-03
+
+Русский
+Aero TV 1.40.1. Боковое меню остаётся в приложениях и Полке. Netflix раскрывает выбранную карточку, Vision оживляет значок погоды. Ваши обои, целые иконки, расширенные описания и оригинальные логотипы доступных проектов. Точка в меню Netflix и Vision загорается зелёным при активном VPN.
+
+English
+Aero TV 1.40.1 keeps the side menu in Apps and Polka. Netflix expands the selected card, and Vision animates the weather icon. All three themes support your wallpaper, uncropped icons, longer summaries and title logos when available. The dot on the Netflix and Vision menus turns green when a VPN is active.
+
+简体中文
+Aero TV 1.40.1 在应用和 Polka 页面保留侧边菜单。Netflix 会放大选中的卡片，Vision 新增天气图标动画。三款主题均支持自选壁纸，完整显示应用图标及更长的简介，并在有资源时显示作品标志。 VPN 连接时，Netflix 和 Vision 菜单上的圆点会变绿。
+
+한국어
+Aero TV 1.40.1에서는 앱과 Polka에서도 사이드 메뉴를 사용할 수 있습니다. Netflix는 선택한 카드를 확대하고 Vision은 날씨 아이콘에 움직임을 더합니다. 세 테마에서 내 배경화면, 잘리지 않는 아이콘, 더 긴 줄거리와 제공되는 작품 로고를 볼 수 있습니다. VPN이 연결되면 Netflix와 Vision 메뉴의 점이 초록색으로 바뀝니다.
+
+日本語
+Aero TV 1.40.1 ではアプリと Polka でもサイドメニューを使えます。Netflix は選択したカードを拡大し、Vision は天気アイコンをアニメーション表示します。3つのテーマで好みの壁紙、切れないアイコン、長めのあらすじ、対応作品のタイトルロゴを楽しめます。 VPN 接続中は Netflix と Vision のメニューの点が緑色になります。
+
+Español
+Aero TV 1.40.1 conserva el menú lateral en Aplicaciones y Polka. Netflix amplía la tarjeta seleccionada y Vision anima el icono del tiempo. Los tres temas admiten tu fondo, iconos completos, sinopsis más largas y logotipos de los títulos disponibles. El punto del menú de Netflix y Vision se ilumina en verde al conectar la VPN.
+
+Deutsch
+Aero TV 1.40.1 behält das Seitenmenü in Apps und Polka bei. Netflix vergrößert die ausgewählte Karte, Vision animiert das Wettersymbol. Alle drei Designs zeigen dein Hintergrundbild, vollständige App-Symbole, längere Inhaltsangaben und verfügbare Titellogos. Bei aktiver VPN-Verbindung leuchtet der Punkt im Menü von Netflix und Vision grün.
+
+Français
+Aero TV 1.40.1 conserve le menu latéral dans Applications et Polka. Netflix agrandit la carte sélectionnée et Vision anime l’icône météo. Les trois thèmes affichent votre fond d’écran, les icônes en entier, des résumés plus longs et les logos des œuvres disponibles. Le point du menu Netflix et Vision devient vert quand le VPN est actif.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.40.1/AeroTV-1.40.1.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.40.1)
+
 ## Aero TV 1.40 · 2026-12-03
 
 Русский
