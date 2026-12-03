@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.40 · 2026-12-03
+
+Русский
+Aero TV 1.40. В разделе «Настройки → Оформление» появились Netflix, Vision и OldTimes. У каждой темы свой главный экран, оформление обложек и подсветка пульта. Если у приложения нет рекомендаций, на экране могут появиться проекты из подключённой Полки.
+
+English
+Aero TV 1.40. Choose Netflix, Vision or OldTimes in Settings → Appearance. Each has its own home layout, cover treatment and remote focus. When an app has no recommendations, titles from your connected Polka library can appear instead.
+
+简体中文
+Aero TV 1.40。在“设置 → 外观”中可选择 Netflix、Vision 或 OldTimes。每个主题都有独立的主屏幕布局、封面样式和遥控器焦点效果。应用没有推荐时，主屏幕可显示已连接的 Polka 片库中的作品。
+
+한국어
+Aero TV 1.40. 설정 → 모양에서 Netflix, Vision, OldTimes 테마를 선택할 수 있습니다. 테마마다 홈 화면 배치와 표지, 리모컨 포커스 효과가 다릅니다. 앱에 추천 항목이 없으면 연결된 Polka 보관함의 작품을 표시할 수 있습니다.
+
+日本語
+Aero TV 1.40。「設定 → 外観」で Netflix、Vision、OldTimes を選べます。テーマごとにホーム画面の配置、カバーの見せ方、リモコンのフォーカス表示が変わります。アプリにおすすめがない場合は、連携した Polka ライブラリの作品を表示できます。
+
+Español
+Aero TV 1.40. Elige Netflix, Vision u OldTimes en Ajustes → Apariencia. Cada tema tiene su propia pantalla de inicio, diseño de carátulas e indicador de selección para el mando. Si una app no tiene recomendaciones, pueden aparecer títulos de tu biblioteca de Polka vinculada.
+
+Deutsch
+Aero TV 1.40. Unter Einstellungen → Darstellung stehen Netflix, Vision und OldTimes zur Wahl. Jedes Design hat eine eigene Startseite, Coveransicht und Fokusmarkierung für die Fernbedienung. Hat eine App keine Empfehlungen, können Titel aus deiner verknüpften Polka-Bibliothek erscheinen.
+
+Français
+Aero TV 1.40. Choisissez Netflix, Vision ou OldTimes dans Paramètres → Apparence. Chaque thème propose son propre écran d’accueil, sa présentation des affiches et son indicateur de sélection à la télécommande. Si une appli ne propose aucune recommandation, les titres de votre bibliothèque Polka associée peuvent apparaître.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.40/AeroTV-1.40.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.40)
+
 ## Aero TV 1.39.3 · 2026-12-03
 
 Русский
