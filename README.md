@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.40.2 · 2026-12-04
+
+Русский
+Aero TV 1.40.2. В Netflix и каталоге приложений трёх кинотем плитки повторяют формат ТВ-баннеров 16:9. На главной в Vision и OldTimes квадратные иконки занимают всю плитку. В боковом меню этих двух тем при навигации видны только иконки. Названия доступны для экранного диктора.
+
+English
+Aero TV 1.40.2. Netflix favourites and the app grids in all three cinema themes now fit 16:9 TV banners. Square icons fill the home tiles in Vision and OldTimes. Their side menus use icons only and keep spoken labels for screen readers.
+
+简体中文
+Aero TV 1.40.2。Netflix 收藏栏及三款影视主题的应用网格现已适配 16:9 电视横幅。Vision 和 OldTimes 的主页使用铺满方形磁贴的应用图标。两款主题的侧边菜单仅显示图标，屏幕阅读器仍可朗读名称。
+
+한국어
+Aero TV 1.40.2. Netflix 즐겨찾기와 세 가지 영화 테마의 앱 목록에서 16:9 TV 배너가 타일에 맞게 표시됩니다. Vision과 OldTimes 홈에서는 정사각형 아이콘이 타일을 채웁니다. 두 테마의 사이드 메뉴에는 아이콘만 표시되며 스크린 리더는 항목 이름을 읽어 줍니다.
+
+日本語
+Aero TV 1.40.2。Netflix のお気に入りと3つの映画テーマのアプリ一覧で、16:9 のテレビ用バナーがタイルに収まります。Vision と OldTimes のホームでは正方形のアイコンがタイルいっぱいに表示されます。両テーマのサイドメニューはアイコンのみの表示になり、項目名は読み上げに対応しています。
+
+Español
+Aero TV 1.40.2. Los favoritos de Netflix y las cuadrículas de aplicaciones de los tres temas de cine se ajustan a los banners de TV en 16:9. En Vision y OldTimes los iconos cuadrados llenan las tarjetas de inicio. Sus menús laterales muestran solo iconos y conservan los nombres para los lectores de pantalla.
+
+Deutsch
+Aero TV 1.40.2. Die Favoriten in Netflix und die App-Übersichten aller drei Kinodesigns zeigen TV-Banner im Format 16:9. In Vision und OldTimes füllen quadratische Symbole die Kacheln auf der Startseite. Die Seitenmenüs dieser beiden Designs zeigen nur Symbole. Screenreader lesen die Namen weiterhin vor.
+
+Français
+Aero TV 1.40.2. Les favoris de Netflix et les grilles d’applications des trois thèmes cinéma s’adaptent aux bannières TV au format 16:9. Dans Vision et OldTimes, les icônes carrées remplissent les tuiles d’accueil. Leurs menus latéraux affichent uniquement les icônes et conservent les libellés pour les lecteurs d’écran.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.40.2/AeroTV-1.40.2.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.40.2)
+
 ## Aero TV 1.40.1 · 2026-12-03
 
 Русский
