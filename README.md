@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41.4 · 2026-12-09
+
+Русский
+Aero TV 1.41.4. Исправлен ввод с телефона в поиске Seena и VK Видео. В Seena выбери строку поиска, в VK Видео выдели букву на нужной раскладке. После обновления перезапусти помощник ADB.
+
+English
+Aero TV 1.41.4 fixes phone typing in Seena and VK Видео search. Select the search field in Seena. In VK Видео, highlight a letter on the desired keyboard layout. Restart the ADB helper after updating.
+
+简体中文
+Aero TV 1.41.4 修复了用手机在 Seena 和 VK Видео 中输入搜索词的问题。在 Seena 中选中搜索框，在 VK Видео 中切换到所需的键盘布局并选中一个字母。更新后请重启 ADB 助手。
+
+한국어
+Aero TV 1.41.4에서 Seena와 VK Видео 검색 시 휴대전화로 글자를 입력할 수 있도록 수정했습니다. Seena에서는 검색창을, VK Видео에서는 원하는 자판의 글자 키를 선택하세요. 업데이트 후 ADB 도우미를 다시 실행하세요.
+
+日本語
+Aero TV 1.41.4。Seena と VK Видео の検索でスマホから文字を入力できるように修正しました。Seena では検索欄に、VK Видео では使いたい配列の文字キーにカーソルを合わせます。更新後に ADB ヘルパーを再起動してください。
+
+Español
+Aero TV 1.41.4 corrige la escritura desde el móvil al buscar en Seena y VK Видео. Selecciona el campo de búsqueda en Seena. En VK Видео, elige el idioma del teclado y resalta una letra. Reinicia el asistente ADB tras actualizar.
+
+Deutsch
+Aero TV 1.41.4 behebt die Texteingabe per Handy in der Suche von Seena und VK Видео. Wähle in Seena das Suchfeld. Markiere in VK Видео einen Buchstaben auf der gewünschten Tastatur. Starte nach dem Update den ADB-Helfer neu.
+
+Français
+Aero TV 1.41.4 corrige la saisie depuis le téléphone dans la recherche de Seena et de VK Видео. Sélectionnez le champ de recherche dans Seena. Dans VK Видео, choisissez la langue du clavier et placez le curseur sur une lettre. Relancez l’assistant ADB après la mise à jour.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41.4/AeroTV-1.41.4.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41.4) · [Aero Remote](REMOTE-1.41.4.txt) · [ADB](remote-keys.sh)
+
 ## Aero TV 1.41.3 · 2026-12-09
 
 Русский
