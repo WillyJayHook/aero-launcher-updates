@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41.5 · 2026-12-09
+
+Русский
+В Aero TV 1.41.5 исправлен ввод с телефона в поиске шести приложений — Кинопоиск, Иви, Okko, RUTUBE, KION и Lampa. Перезапусти помощник ADB после обновления. Открой поиск на ТВ и выбери нужную раскладку. Набор символов зависит от приложения.
+
+English
+Aero TV 1.41.5 fixes phone typing in search in Кинопоиск, Иви, Okko, RUTUBE, KION and Lampa. Restart the ADB helper after updating. Open search on the TV and choose a keyboard layout. Available characters vary by app.
+
+简体中文
+Aero TV 1.41.5 修复了用手机在 Кинопоиск、Иви、Okko、RUTUBE、KION 和 Lampa 中输入搜索词的问题。更新后请重启 ADB 助手，在电视上打开搜索并选择键盘布局。可用字符因应用而异。
+
+한국어
+Aero TV 1.41.5에서 Кинопоиск, Иви, Okko, RUTUBE, KION, Lampa 검색 시 휴대전화 입력 문제를 해결했습니다. 업데이트 후 ADB 도우미를 다시 실행하고 TV에서 검색을 열어 자판을 선택하세요. 사용 가능한 문자는 앱마다 다릅니다.
+
+日本語
+Aero TV 1.41.5。Кинопоиск、Иви、Okko、RUTUBE、KION、Lampa の検索でスマホからの文字入力を修正しました。更新後に ADB ヘルパーを再起動し、テレビで検索を開いて配列を選んでください。使える文字はアプリによって異なります。
+
+Español
+Aero TV 1.41.5 corrige la escritura desde el móvil al buscar en Кинопоиск, Иви, Okko, RUTUBE, KION y Lampa. Reinicia el asistente ADB tras actualizar. Abre la búsqueda en la TV y elige el teclado. Los caracteres disponibles dependen de la aplicación.
+
+Deutsch
+Aero TV 1.41.5 behebt die Handyeingabe in der Suche von Кинопоиск, Иви, Okko, RUTUBE, KION und Lampa. Starte nach dem Update den ADB-Helfer neu. Öffne am TV die Suche und wähle das Tastaturlayout. Die verfügbaren Zeichen hängen von der App ab.
+
+Français
+Aero TV 1.41.5 corrige la saisie depuis le téléphone dans la recherche de Кинопоиск, Иви, Okko, RUTUBE, KION et Lampa. Relancez l’assistant ADB après la mise à jour. Ouvrez la recherche sur la TV et choisissez le clavier. Les caractères disponibles dépendent de l’application.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41.5/AeroTV-1.41.5.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41.5) · [Aero Remote](REMOTE-1.41.5.txt) · [ADB](remote-keys.sh)
+
 ## Aero TV 1.41.4 · 2026-12-09
 
 Русский
