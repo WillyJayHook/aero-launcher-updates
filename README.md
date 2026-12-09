@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41.1 · 2026-12-09
+
+Русский
+Aero TV 1.41.1. Для стрелок, OK и меню в других приложениях включи «Пульт вне Aero» и закрой окно. Обнови страницу пульта, нажми значок ТВ и введи код с экрана Android TV. Зелёная точка у aero означает связь с лаунчером, серая — нет связи.
+
+English
+Aero TV 1.41.1. For arrows, OK and Menu in other apps, enable Control outside Aero and close the dialog. Reload the remote, tap the TV icon and enter the Android TV code. A green dot next to aero means the launcher is connected. Gray means offline.
+
+简体中文
+Aero TV 1.41.1。要在其他应用中使用方向键、确认键和菜单键，请开启“控制其他应用”并关闭窗口。刷新遥控器网页，点按电视图标并输入 Android TV 上的代码。aero 旁的绿点表示已连接启动器，灰点表示未连接。
+
+한국어
+Aero TV 1.41.1. 다른 앱에서 방향키와 확인, 메뉴 버튼을 쓰려면 Aero 외부 제어를 켜고 창을 닫으세요. 리모컨 페이지를 새로고침하고 TV 아이콘을 눌러 Android TV 코드를 입력하세요. aero 옆의 초록색 점은 런처 연결, 회색 점은 연결 끊김을 뜻합니다.
+
+日本語
+Aero TV 1.41.1。他のアプリで方向キー、決定、メニューを使うには「Aero 以外での操作」を有効にして画面を閉じます。リモコンのページを再読み込みし、テレビのアイコンをタップして Android TV のコードを入力します。aero の横の点はランチャーに接続中なら緑、未接続ならグレーです。
+
+Español
+Aero TV 1.41.1. Para usar las flechas, OK y Menú en otras apps, activa Control fuera de Aero y cierra la ventana. Recarga el mando, toca el icono de TV e introduce el código de Android TV. El punto junto a aero es verde con conexión al lanzador y gris sin ella.
+
+Deutsch
+Aero TV 1.41.1. Für Pfeiltasten, OK und Menü in anderen Apps aktiviere die Steuerung außerhalb von Aero und schließe das Fenster. Lade die Fernbedienung neu, tippe auf das TV-Symbol und gib den Android TV-Code ein. Der Punkt neben aero ist bei Verbindung zum Launcher grün, sonst grau.
+
+Français
+Aero TV 1.41.1. Pour les flèches, OK et Menu dans les autres applis, activez le contrôle hors d’Aero et fermez la fenêtre. Rechargez la télécommande, touchez l’icône TV et saisissez le code Android TV. Le point près d’aero est vert si le lanceur est connecté, gris sinon.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41.1/AeroTV-1.41.1.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41.1) · [Aero Remote](REMOTE-1.41.1.txt)
+
 ## Aero TV 1.41 · 2026-12-09
 
 Русский

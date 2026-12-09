@@ -1,0 +1,57 @@
+Aero Remote · Aero TV 1.41.1
+
+Русский
+1. Подключи телефон и ТВ к одной доверенной домашней сети. Открой Настройки → Подключения → Пульт на телефоне → Включить. Сервер работает в фоне, пока включён пульт и запущена служба Aero. HTTP не зашифрован. Не открывай порт 8080 в интернет.
+2. Отсканируй QR-код или открой указанный адрес в браузере телефона и нажми «Подключить телефон». Если шестизначные коды совпадают, выбери «Разрешить» на ТВ. В списке подключённых телефонов можно отозвать доступ по адресу и коду. Сохрани адрес в закладках. Если адрес ТВ изменился, отсканируй QR-код снова.
+3. Смахивай для перехода, коснись для OK. Удерживай OK в Aero для дополнительных действий. Для ввода текста выбери поле в Aero, например город в погоде, затем нажми значок клавиатуры на телефоне. Приложения запускаются из каталога Aero.
+4. Для управления вне Aero открой «Пульт вне Aero», разреши службу «Aero · кнопка Home» в специальных возможностях, вернись в меню пульта и включи эту опцию. «Домой» возвращает в Aero.
+5. Закрой окно пульта на ТВ и обнови страницу на телефоне. Нажми значок ТВ → Подключить Android TV. Введи 6 символов с экрана ТВ. Этот второй код нужен один раз для стрелок, OK и меню. Нужна активная служба Android TV Remote Service v2. Отключить её от Aero можно через тот же значок. Точка у aero зелёная, когда телефон подключён к лаунчеру, и серая, когда связи нет. Громкость, медиакнопки и блокировка экрана зависят от устройства и приложения. Включить выключенный ТВ через этот сервер нельзя.
+
+English
+1. Connect the phone and TV to the same trusted home network. Choose Settings → Connections → Phone remote → Turn on. The server runs in the background while the remote is enabled and the Aero service is running. HTTP is unencrypted. Never expose port 8080 to the internet.
+2. Scan the QR code or open the displayed address in your phone browser and tap Pair phone. Choose Allow on the TV only if both six-digit codes match. Revoke a paired phone by its address and code. Bookmark the page. Scan again if the TV address changes.
+3. Swipe to move and tap to select. Hold OK for more actions in Aero. Select a text field in Aero, such as a weather city, then tap the keyboard icon on the phone. Start apps from the Aero catalog.
+4. To control other apps, open Control outside Aero, allow Aero · Home button in Accessibility, return to the remote menu and enable the option. Home returns to Aero.
+5. Close remote settings on the TV and reload the page on your phone. Tap the TV icon → Connect Android TV. Enter the 6 characters shown on the TV. This second code pairs arrows, OK and Menu once. Android TV Remote Service v2 must be enabled. Use the same icon to disconnect. The aero dot is green when the phone is connected to the launcher and gray when disconnected. Volume, media keys and screen lock depend on the device and app. The server cannot power on a TV that is off.
+
+简体中文
+1. 将手机和电视连接到同一可信家庭网络。打开设置 → 连接 → 手机遥控器并启用。启用遥控器且 Aero 服务运行时，服务器会在后台工作。HTTP 未加密。请勿将端口 8080 暴露到互联网。
+2. 扫码或用手机浏览器打开屏幕上的地址，点击“配对手机”。仅当两个六位数验证码一致时，才在电视上允许。可通过配对时的地址和验证码撤销手机的权限。可将网页加入书签。电视地址更改后请重新扫码。
+3. 滑动移动，轻点确认。在 Aero 中长按确认键查看更多操作。在 Aero 中选择输入框（如天气城市），然后点手机上的键盘图标。可从 Aero 目录启动应用。
+4. 打开“控制其他应用”，在无障碍设置中允许“Aero · 主页键”，再返回遥控器菜单启用该选项。主页键返回 Aero。
+5. 关闭电视上的遥控器设置并刷新手机页面。点按电视图标 → 连接 Android TV，输入电视上的 6 位代码。此第二次配对只需进行一次，即可使用方向键、确认键和菜单键。需要启用 Android TV Remote Service v2。可通过同一图标断开连接。aero 旁的绿点表示手机已连接启动器，灰点表示未连接。 音量、媒体键和锁屏取决于设备和应用。服务器无法将已关机的电视开机。
+
+한국어
+1. 휴대전화와 TV를 신뢰할 수 있는 같은 홈 네트워크에 연결하세요. 설정 → 연결 → 휴대전화 리모컨에서 기능을 켜세요. 리모컨을 켜고 Aero 서비스가 실행되는 동안 서버가 백그라운드에서 작동합니다. HTTP는 암호화되지 않습니다. 인터넷에 8080 포트를 공개하지 마세요.
+2. QR 코드를 스캔하거나 휴대전화 브라우저에서 표시된 주소를 열고 휴대전화 연결을 누르세요. 양쪽의 여섯 자리 코드가 같을 때만 TV에서 허용하세요. 연결 당시의 주소와 코드로 휴대전화 접근을 취소할 수 있습니다. 페이지를 즐겨찾기에 추가하고 TV 주소가 바뀌면 다시 스캔하세요.
+3. 밀어서 이동하고 탭하여 선택하세요. Aero에서 확인을 길게 누르면 추가 작업이 표시됩니다. 날씨 도시 등 Aero 입력란을 선택한 후 휴대전화의 키보드 아이콘을 누르세요. Aero 목록에서 앱을 실행할 수 있습니다.
+4. Aero 외부 제어에서 접근성 서비스인 Aero · 홈 버튼을 허용한 다음 리모컨 메뉴로 돌아와 옵션을 켜세요. 홈을 누르면 Aero로 돌아갑니다.
+5. TV에서 리모컨 설정을 닫고 휴대전화 페이지를 새로고침하세요. TV 아이콘 → Android TV 연결을 누르고 TV에 표시된 코드 6자를 입력하세요. 방향키와 확인, 메뉴 버튼을 위한 두 번째 코드는 한 번만 입력하면 됩니다. Android TV Remote Service v2가 켜져 있어야 합니다. 같은 아이콘으로 연결을 해제할 수 있습니다. aero 옆의 점은 휴대전화와 런처가 연결되면 초록색, 끊기면 회색입니다. 음량, 미디어 키, 화면 잠금은 기기와 앱에 따라 다릅니다. 서버로 꺼진 TV를 켤 수 없습니다.
+
+日本語
+1. スマホとテレビを同じ信頼できる家庭内ネットワークに接続し、「設定 → 接続 → スマホリモコン」で有効にします。リモコンが有効で Aero サービスの実行中はサーバーがバックグラウンドで動作します。HTTP は暗号化されません。ポート 8080 をインターネットに公開しないでください。
+2. QR コードを読み取るか、表示されたアドレスをスマホのブラウザで開いて「スマホを登録」をタップします。6 桁のコードが一致した場合のみテレビで許可します。登録時のアドレスとコードでアクセスを取り消せます。ページをブックマークし、テレビのアドレスが変わったら再度読み取ってください。
+3. スワイプで移動、タップで決定します。Aero で決定を長押しすると他の操作が表示されます。天気の都市名など Aero の入力欄を選んでからスマホのキーボードアイコンをタップします。アプリは Aero の一覧から起動できます。
+4. 「Aero 以外での操作」を開き、ユーザー補助で「Aero · Home ボタン」を許可し、リモコンのメニューに戻ってこの設定を有効にします。ホームで Aero に戻ります。
+5. テレビのリモコン設定を閉じ、スマホのページを再読み込みします。テレビアイコン → Android TV に接続をタップし、テレビの 6 文字を入力します。方向キー、決定、メニュー用の 2 つ目のコードは初回のみ必要です。Android TV Remote Service v2 を有効にしてください。同じアイコンから接続を解除できます。aero の横の点はスマホとランチャーの接続時は緑、未接続時はグレーです。 音量、メディアキー、画面ロックは機器とアプリによります。電源が切れたテレビをサーバーから起動することはできません。
+
+Español
+1. Conecta el móvil y la TV a la misma red doméstica de confianza. Activa Ajustes → Conexiones → Mando en el móvil. El servidor funciona en segundo plano mientras el mando esté activado y el servicio de Aero esté en marcha. HTTP no está cifrado. No expongas el puerto 8080 a internet.
+2. Escanea el QR o abre la dirección indicada en el navegador del móvil y toca Vincular móvil. Acepta en la TV solo si coinciden los códigos de seis cifras. Puedes retirar el acceso por dirección y código. Guarda la página en favoritos y vuelve a escanear si cambia la dirección de la TV.
+3. Desliza para moverte y toca para aceptar. Mantén OK para ver más opciones en Aero. Elige un campo de Aero, como la ciudad del tiempo, y toca el teclado del móvil. Abre aplicaciones desde el catálogo de Aero.
+4. En Control fuera de Aero, permite Aero · botón de inicio en Accesibilidad, vuelve al menú del mando y activa la opción. Inicio vuelve a Aero.
+5. Cierra los ajustes del mando en la TV y recarga la página en el móvil. Toca el icono de TV → Conectar Android TV e introduce los 6 caracteres de la TV. Este segundo código solo se pide una vez para usar las flechas, OK y Menú. Se requiere Android TV Remote Service v2 activo. Usa el mismo icono para desconectar. El punto de aero es verde cuando el móvil está conectado al lanzador y gris cuando no lo está. El volumen, las teclas multimedia y el bloqueo dependen del equipo y de la aplicación. El servidor no puede encender una TV apagada.
+
+Deutsch
+1. Verbinde Smartphone und TV mit demselben vertrauenswürdigen Heimnetz. Aktiviere Einstellungen → Verbindungen → Smartphone-Fernbedienung. Der Server läuft im Hintergrund, solange die Fernbedienung aktiviert ist und der Aero-Dienst läuft. HTTP ist unverschlüsselt. Gib Port 8080 nicht im Internet frei.
+2. Scanne den QR-Code oder öffne die angezeigte Adresse im Browser und tippe auf Smartphone koppeln. Erlaube den Zugriff am TV nur bei identischen sechsstelligen Codes. Du kannst ihn anhand von Adresse und Code wieder entziehen. Speichere die Seite als Lesezeichen und scanne erneut, wenn sich die TV-Adresse ändert.
+3. Wische zum Navigieren und tippe zum Auswählen. Halte OK für weitere Aktionen in Aero gedrückt. Wähle ein Textfeld in Aero, etwa den Wetterort, und tippe am Smartphone auf die Tastatur. Starte Apps aus dem Aero-Katalog.
+4. Öffne Steuerung außerhalb von Aero, erlaube Aero · Home-Taste in den Bedienungshilfen und aktiviere danach die Option im Fernbedienungsmenü. Die Home-Taste öffnet Aero.
+5. Schließe die Fernbedienungseinstellungen am TV und lade die Seite auf dem Handy neu. Tippe auf das TV-Symbol → Android TV verbinden und gib die 6 Zeichen vom TV ein. Dieser zweite Code ist einmalig für Pfeiltasten, OK und Menü nötig. Android TV Remote Service v2 muss aktiv sein. Über dasselbe Symbol kannst du die Verbindung trennen. Der Punkt bei aero ist grün, wenn das Handy mit dem Launcher verbunden ist, sonst grau. Lautstärke, Medientasten und Bildschirmsperre hängen von Gerät und App ab. Der Server kann einen ausgeschalteten TV nicht einschalten.
+
+Français
+1. Connectez le téléphone et le téléviseur au même réseau domestique de confiance. Activez Paramètres → Connexions → Télécommande mobile. Le serveur fonctionne en arrière-plan tant que la télécommande est activée et le service Aero en cours d’exécution. HTTP n’est pas chiffré. N’exposez jamais le port 8080 à Internet.
+2. Scannez le code QR ou ouvrez l’adresse indiquée dans le navigateur du téléphone, puis touchez Associer le téléphone. Autorisez la connexion sur le téléviseur uniquement si les deux codes à six chiffres sont identiques. Révoquez l’accès à l’aide de l’adresse et du code. Ajoutez la page aux favoris et scannez à nouveau si l’adresse change.
+3. Balayez pour naviguer, touchez pour valider. Maintenez OK pour plus d’actions dans Aero. Sélectionnez un champ dans Aero, par exemple la ville pour la météo, puis touchez le clavier du téléphone. Lancez des applications depuis le catalogue Aero.
+4. Ouvrez Contrôle hors d’Aero, autorisez Aero · bouton Home dans les options d’accessibilité, puis revenez au menu de la télécommande pour activer l’option. Accueil ouvre Aero.
+5. Fermez les réglages de la télécommande sur le téléviseur et rechargez la page du téléphone. Touchez l’icône TV → Connecter Android TV et saisissez les 6 caractères affichés sur le téléviseur. Ce second code est nécessaire une seule fois pour les flèches, OK et Menu. Android TV Remote Service v2 doit être actif. Utilisez la même icône pour vous déconnecter. Le point près d’aero est vert si le téléphone est connecté au lanceur, gris sinon. Le volume, les touches multimédias et le verrouillage dépendent de l’appareil et de l’application. Le serveur ne peut pas allumer un téléviseur éteint.
