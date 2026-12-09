@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41.2 · 2026-12-09
+
+Русский
+Aero TV 1.41.2. Исправили показ кода пульта на Android 11. Если ТВ принимает код, но отклоняет кнопки вне Aero, можно запустить помощник ADB с компьютера. После перезагрузки ТВ его нужно запустить снова. Инструкция в разделе Aero Remote на GitHub.
+
+English
+Aero TV 1.41.2 fixes the missing remote code on Android 11. If your TV accepts the code but refuses keys outside Aero, you can start the optional ADB helper from a computer. Start it again after a reboot. See Aero Remote on GitHub.
+
+简体中文
+Aero TV 1.41.2 修复了 Android 11 不显示遥控器配对码的问题。若电视接受代码后仍无法控制其他应用，可从电脑启动 ADB 助手。电视重启后需再次启动助手。详见 GitHub 上的 Aero Remote 指南。
+
+한국어
+Aero TV 1.41.2. Android 11에서 리모컨 코드가 보이지 않던 문제를 해결했습니다. TV가 코드를 승인해도 다른 앱에서 버튼이 작동하지 않으면 컴퓨터에서 ADB 도우미를 실행할 수 있습니다. TV 재부팅 후 다시 실행하세요. GitHub의 Aero Remote 안내를 참고하세요.
+
+日本語
+Aero TV 1.41.2。Android 11 でリモコンのコードが表示されない問題を修正しました。コードが承認されても他のアプリでボタンが効かない場合、パソコンから ADB ヘルパーを起動できます。テレビの再起動後は再度起動してください。手順は GitHub の Aero Remote ガイドをご覧ください。
+
+Español
+Aero TV 1.41.2 corrige la falta del código del mando en Android 11. Si la TV acepta el código pero no los botones fuera de Aero, puedes iniciar el asistente ADB desde un ordenador. Repítelo tras reiniciar la TV. Consulta Aero Remote en GitHub.
+
+Deutsch
+Aero TV 1.41.2 behebt die fehlende Codeanzeige unter Android 11. Akzeptiert der TV den Code, aber keine Tasten außerhalb von Aero, kannst du den ADB-Helfer am Computer starten. Wiederhole dies nach einem TV-Neustart. Anleitung unter Aero Remote auf GitHub.
+
+Français
+Aero TV 1.41.2 corrige l’absence du code de la télécommande sous Android 11. Si le téléviseur accepte le code mais refuse les touches hors d’Aero, lancez l’assistant ADB depuis un ordinateur. Relancez-le après un redémarrage du téléviseur. Voir le guide Aero Remote sur GitHub.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41.2/AeroTV-1.41.2.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41.2) · [Aero Remote](REMOTE-1.41.2.txt) · [ADB](remote-keys.sh)
+
 ## Aero TV 1.41.1 · 2026-12-09
 
 Русский
