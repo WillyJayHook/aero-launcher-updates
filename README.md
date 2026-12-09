@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41.3 · 2026-12-09
+
+Русский
+Aero TV 1.41.3. Пульт с телефона вводит текст в обычные поля Android и в поиск Zona. Для ввода вне Aero на Android 7 и новее запусти помощник ADB после обновления. В Zona открой экранную клавиатуру. Не отправляй пароли через пульт.
+
+English
+Aero TV 1.41.3. Use your phone to type in Android text fields and Zona search. For input outside Aero on Android 7 or later, start the ADB helper after updating. Open the on-screen keyboard in Zona. Never send passwords through the remote.
+
+简体中文
+Aero TV 1.41.3。用手机在 Android 文本框和 Zona 搜索中输入文字。在 Android 7 及以上版本中，更新后启动 ADB 助手即可在 Aero 外输入。使用 Zona 时请打开屏幕键盘。请勿通过遥控器发送密码。
+
+한국어
+Aero TV 1.41.3. 휴대전화로 Android 입력란과 Zona 검색에 글자를 입력하세요. Android 7 이상에서 Aero 외부 입력을 사용하려면 업데이트 후 ADB 도우미를 실행하세요. Zona에서는 화면 키보드를 여세요. 리모컨으로 비밀번호를 보내지 마세요.
+
+日本語
+Aero TV 1.41.3。スマホから Android の入力欄や Zona の検索に文字を入力できます。Android 7 以降で Aero 以外に入力するには、更新後に ADB ヘルパーを起動してください。Zona では画面キーボードを開きます。リモコンでパスワードを送信しないでください。
+
+Español
+Aero TV 1.41.3. Escribe desde el móvil en campos de Android y en la búsqueda de Zona. Para escribir fuera de Aero en Android 7 o posterior, inicia el asistente ADB tras actualizar. En Zona abre el teclado en pantalla. No envíes contraseñas con el mando.
+
+Deutsch
+Aero TV 1.41.3. Schreibe mit dem Handy in Android-Textfelder und die Zona-Suche. Für Eingaben außerhalb von Aero ab Android 7 starte den ADB-Helfer nach dem Update. Öffne in Zona die Bildschirmtastatur. Sende keine Passwörter über die Fernbedienung.
+
+Français
+Aero TV 1.41.3. Saisissez du texte depuis votre téléphone dans les champs Android et la recherche Zona. Pour écrire hors d’Aero sous Android 7 ou version ultérieure, lancez l’assistant ADB après la mise à jour. Ouvrez le clavier à l’écran dans Zona. N’envoyez aucun mot de passe via la télécommande.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41.3/AeroTV-1.41.3.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41.3) · [Aero Remote](REMOTE-1.41.3.txt) · [ADB](remote-keys.sh)
+
 ## Aero TV 1.41.2 · 2026-12-09
 
 Русский
