@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.41 · 2026-12-09
+
+Русский
+Aero TV 1.41. Открой Настройки → Подключения → Пульт на телефоне. Отсканируй QR-код и сверь код на ТВ. В браузере доступны кнопки, тачпад, запуск приложений и ввод текста в Aero. Используй доверенную домашнюю сеть. HTTP не зашифрован.
+
+English
+Aero TV 1.41. Open Settings → Connections → Phone remote. Scan the QR code and match the code on the TV. Use buttons, a touchpad, app shortcuts and text entry in Aero from your browser. Use a trusted home network. HTTP is unencrypted.
+
+简体中文
+Aero TV 1.41。打开设置 → 连接 → 手机遥控器，扫码后在电视上核对配对码。可在浏览器中使用按键和触控板、启动应用并向 Aero 输入文字。HTTP 未加密，请仅在可信的家庭网络中使用。
+
+한국어
+Aero TV 1.41. 설정 → 연결 → 휴대전화 리모컨에서 QR 코드를 스캔하고 TV에서 코드를 확인하세요. 브라우저에서 버튼과 터치패드로 조작하고 앱을 실행하거나 Aero에 글자를 입력할 수 있습니다. HTTP는 암호화되지 않으므로 신뢰할 수 있는 홈 네트워크에서만 사용하세요.
+
+日本語
+Aero TV 1.41。「設定 → 接続 → スマホリモコン」を開き、QR コードを読み取ってテレビでコードを確認します。ブラウザでボタンやタッチパッドを使い、アプリの起動や Aero への文字入力ができます。HTTP は暗号化されないため、信頼できる家庭内ネットワークでのみ使用してください。
+
+Español
+Aero TV 1.41. Abre Ajustes → Conexiones → Mando en el móvil. Escanea el QR y comprueba el código en la TV. Usa los botones y el panel táctil, abre aplicaciones y escribe en Aero desde el navegador. Usa una red doméstica de confianza. HTTP no está cifrado.
+
+Deutsch
+Aero TV 1.41. Öffne Einstellungen → Verbindungen → Smartphone-Fernbedienung. Scanne den QR-Code und vergleiche den Code am TV. Im Browser kannst du Tasten und Touchpad nutzen, Apps starten und Text in Aero eingeben. Nutze ein vertrauenswürdiges Heimnetz. HTTP ist unverschlüsselt.
+
+Français
+Aero TV 1.41. Ouvrez Paramètres → Connexions → Télécommande mobile. Scannez le code QR et vérifiez le code sur le téléviseur. Utilisez les touches et le pavé tactile, lancez des applications et saisissez du texte dans Aero depuis le navigateur. Utilisez un réseau domestique de confiance. HTTP n’est pas chiffré.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.41/AeroTV-1.41.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.41) · [Aero Remote](REMOTE-1.41.txt)
+
 ## Aero TV 1.40.2 · 2026-12-04
 
 Русский
