@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.42.2 · 2026-12-17
+
+Русский
+Aero TV 1.42.2. Во всех темах карточки рекомендаций и баннеры используют широкие кадры. Оригинальные логотипы появились на всех видимых карточках, где они доступны. Если логотипа нет, остаётся название. В библиотеке Полки сохранены вертикальные постеры. Для подбора графики Aero может искать названия из рекомендаций Zona и Seena в Cinemeta.
+
+English
+Aero TV 1.42.2 uses wide backdrops for recommendations and banners in every theme. All visible cards now show original title logos when available. Otherwise, the title stays in text. The Polka library keeps its portrait posters. Aero may look up titles from Zona and Seena recommendations in Cinemeta to find artwork.
+
+简体中文
+Aero TV 1.42.2 在所有主题的推荐卡片和横幅中使用横向剧照。所有可见卡片都会在有原版片名标志时显示该标志，否则显示文字片名。Полка 资料库保留竖版海报。为查找图片，Aero 可能会在 Cinemeta 中搜索 Zona 和 Seena 推荐的片名。
+
+한국어
+Aero TV 1.42.2에서는 모든 테마의 추천 카드와 배너에 가로 배경 이미지를 사용합니다. 화면에 보이는 모든 카드에 작품의 원본 로고가 있으면 표시하고, 없으면 제목을 글자로 표시합니다. Полка 보관함은 세로 포스터를 유지합니다. 이미지를 찾기 위해 Aero가 Zona 및 Seena의 추천 작품명을 Cinemeta에서 검색할 수 있습니다.
+
+日本語
+Aero TV 1.42.2 では、すべてのテーマのおすすめカードとバナーに横長の背景画像を使用します。画面内の各カードに作品のオリジナルロゴがあれば表示し、ない場合はタイトルを文字で表示します。Полка のライブラリでは縦長のポスターを引き続き使用します。画像を探すため、Aero が Zona と Seena のおすすめ作品名を Cinemeta で検索する場合があります。
+
+Español
+Aero TV 1.42.2 usa imágenes panorámicas en las recomendaciones y los banners de todos los temas. Cada tarjeta visible muestra el logotipo original de la película o serie cuando está disponible. Si falta, se ve el título en texto. La biblioteca de Полка conserva los carteles verticales. Para buscar imágenes, Aero puede consultar en Cinemeta los títulos recomendados por Zona y Seena.
+
+Deutsch
+Aero TV 1.42.2 zeigt Empfehlungen und Banner in allen Designs mit Hintergrundbildern im Querformat. Alle sichtbaren Karten zeigen das originale Titellogo, sofern es verfügbar ist. Sonst erscheint der Titel als Text. In der Bibliothek von Полка bleiben die Hochformatposter erhalten. Für die Bildsuche kann Aero die von Zona und Seena empfohlenen Titel bei Cinemeta nachschlagen.
+
+Français
+Aero TV 1.42.2 utilise des images panoramiques pour les recommandations et les bannières de tous les thèmes. Chaque fiche visible affiche le logo original du film ou de la série quand il est disponible. Sinon, le titre reste en texte. La bibliothèque Полка conserve ses affiches verticales. Pour trouver les images, Aero peut rechercher dans Cinemeta les titres recommandés par Zona et Seena.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.42.2/AeroTV-1.42.2.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.42.2)
+
 ## Aero TV 1.42.1 · 2026-12-17
 
 Русский
