@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.43.2 · 2026-12-17
+
+Русский
+В Aero TV 1.43.2 иконки и баннеры приложений заполняют рамку в большой карточке «Для тебя». У Spotify и других приложений исчезли боковые полосы. Изображение остаётся по центру и сохраняет пропорции. Края за пределами рамки обрезаются.
+
+English
+In Aero TV 1.43.2, app icons and banners fill the frame in the large “For you” card. Spotify and other apps no longer have gaps on either side. Images are cropped around the center to keep their proportions.
+
+简体中文
+Aero TV 1.43.2 中，应用图标和横幅会填满“为你推荐”大卡片中的图片框。Spotify 等应用的图片两侧不再留空。图片会按原比例缩放并居中裁剪。
+
+한국어
+Aero TV 1.43.2에서는 앱 아이콘과 배너가 ‘추천’의 큰 카드 안에 있는 이미지 영역을 가득 채웁니다. Spotify 등 앱 이미지 양옆의 여백을 없앴습니다. 원래 비율을 유지하며 가운데를 기준으로 가장자리를 자릅니다.
+
+日本語
+Aero TV 1.43.2 では、「おすすめ」の大きなカードでアプリのアイコンやバナーが画像枠いっぱいに表示されます。Spotify などの画像の左右にあった隙間がなくなりました。縦横比を保ち、中央を基準に画像を切り抜きます。
+
+Español
+En Aero TV 1.43.2, los iconos y banners de las aplicaciones llenan el marco de la tarjeta grande de «Para ti». Ya no quedan franjas laterales en Spotify ni en otras aplicaciones. El recorte centrado mantiene las proporciones.
+
+Deutsch
+In Aero TV 1.43.2 füllen App-Symbole und Banner den Bildrahmen der großen Karte unter „Für dich“ aus. Die seitlichen Streifen bei Spotify und anderen Apps sind verschwunden. Beim mittigen Zuschnitt bleiben die Proportionen erhalten.
+
+Français
+Dans Aero TV 1.43.2, les icônes et les bannières des applications remplissent le cadre de la grande carte « Pour vous ». Les bandes latérales ont disparu pour Spotify et les autres applications. Le recadrage centré préserve les proportions.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.43.2/AeroTV-1.43.2.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.43.2)
+
 ## Aero TV 1.43.1 · 2026-12-17
 
 Русский
