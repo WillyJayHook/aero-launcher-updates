@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.44.1 · 2026-12-17
+
+Русский
+В Aero TV 1.44.1 панель подключения пульта закрывается после ввода верного кода. Исправили регулировку громкости и отключение звука, в том числе при недоступном канале Android TV. После обновления перезагрузи страницу пульта на телефоне.
+
+English
+In Aero TV 1.44.1 the remote’s pairing panel closes after you enter a valid code. Volume and mute now work on TVs with adjustable audio even when the Android TV control connection fails. Reload the remote page on your phone after updating.
+
+简体中文
+Aero TV 1.44.1 在输入正确的配对码后会自动关闭遥控器的配对面板。修复了音量调节和静音问题。即使 Android TV 控制连接不可用，也能调节支持系统音量控制的电视。更新后请在手机上刷新遥控器页面。
+
+한국어
+Aero TV 1.44.1에서는 올바른 코드를 입력하면 리모컨 연결 창이 닫힙니다. Android TV 제어 연결이 끊겨도 시스템 음량 조절을 지원하는 TV에서 음량과 음소거를 조절할 수 있습니다. 업데이트 후 휴대폰에서 리모컨 페이지를 새로고침하세요.
+
+日本語
+Aero TV 1.44.1 では、正しいコードを入力するとリモコンの接続画面が閉じます。Android TV の操作用接続が切れても、システムで音量調整ができるテレビでは音量調整と消音が使えます。更新後にスマートフォンでリモコンのページを再読み込みしてください。
+
+Español
+En Aero TV 1.44.1, el panel de vinculación del mando se cierra al introducir el código correcto. Corregimos el ajuste de volumen y el silencio, incluso si falla la conexión de control de Android TV. Tras actualizar, recarga la página del mando en el móvil.
+
+Deutsch
+In Aero TV 1.44.1 schließt sich das Kopplungsfenster der Fernbedienung nach Eingabe des richtigen Codes. Lautstärke und Stummschaltung funktionieren auf Geräten mit regelbarer Lautstärke auch bei unterbrochener Android TV-Steuerung. Lade nach dem Update die Seite der Fernbedienung auf dem Handy neu.
+
+Français
+Dans Aero TV 1.44.1, le panneau d’association de la télécommande se ferme après la saisie du bon code. Le réglage du volume et le mode muet ont été corrigés, même si la commande via Android TV est indisponible. Après la mise à jour, rechargez la page de la télécommande sur votre téléphone.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.44.1/AeroTV-1.44.1.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.44.1)
+
 ## Aero TV 1.44 · 2026-12-17
 
 Русский
