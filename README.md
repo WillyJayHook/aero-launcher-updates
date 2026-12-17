@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.43.1 · 2026-12-17
+
+Русский
+В Aero TV 1.43.1 появились две иконки для HDMI. Soundbar 1 — звуковые полосы, Soundbar 2 — ноты. На нужном входе удерживай OK, выбери «Настроить вход», отметь иконку и нажми «Сохранить».
+
+English
+Aero TV 1.43.1 adds two HDMI icons. Soundbar 1 shows sound bars and Soundbar 2 shows musical notes. Hold OK on the input, choose Customize input, select an icon and press Save.
+
+简体中文
+Aero TV 1.43.1 新增两款 HDMI 图标。Soundbar 1 是音柱，Soundbar 2 是音符。选中输入端口后长按 OK，选择“自定义输入端口”，选好图标后按“保存”。
+
+한국어
+Aero TV 1.43.1에 HDMI 아이콘 두 개가 추가되었습니다. Soundbar 1은 음량 막대, Soundbar 2는 음표입니다. 원하는 입력에서 OK를 길게 누르고 ‘입력 꾸미기’를 선택한 다음 아이콘을 고르고 ‘저장’을 누르세요.
+
+日本語
+Aero TV 1.43.1 で HDMI 用のアイコンが 2 つ増えました。Soundbar 1 は音量バー、Soundbar 2 は音符です。入力端子を選んで OK を長押しし、「入力をカスタマイズ」でアイコンを選んで「保存」を押します。
+
+Español
+Aero TV 1.43.1 añade dos iconos HDMI. Soundbar 1 muestra barras de sonido y Soundbar 2, notas musicales. Mantén pulsado OK sobre la entrada, elige «Personalizar entrada», selecciona un icono y pulsa «Guardar».
+
+Deutsch
+Aero TV 1.43.1 bietet zwei neue HDMI-Symbole. Soundbar 1 zeigt Pegelbalken, Soundbar 2 Musiknoten. Halte am gewünschten Eingang OK gedrückt, wähle „Eingang anpassen“, dann das Symbol und „Speichern“.
+
+Français
+Aero TV 1.43.1 propose deux nouvelles icônes HDMI. Soundbar 1 affiche des barres de niveau sonore et Soundbar 2 des notes de musique. Maintenez OK sur l’entrée, choisissez « Personnaliser l’entrée », sélectionnez une icône et appuyez sur « Enregistrer ».
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.43.1/AeroTV-1.43.1.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.43.1)
+
 ## Aero TV 1.43 · 2026-12-17
 
 Русский
