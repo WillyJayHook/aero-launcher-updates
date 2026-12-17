@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.43 · 2026-12-17
+
+Русский
+Aero TV 1.43. Если в специальных возможностях ТВ нет службы «Aero · кнопка Home», открой «Настройки → Лаунчер по умолчанию → Home через ADB». Можно включить и отключить службу без ПК. Нужен сетевой ADB. Системный лаунчер и другие службы сохраняются.
+
+English
+Aero TV 1.43. If Aero · Home button is missing from TV accessibility settings, open Settings → Default Home app → Home via ADB. Turn the service on or off without a PC using network ADB. Your default launcher and other services stay in place.
+
+简体中文
+Aero TV 1.43。如果电视的无障碍设置中没有“Aero · Home 按钮”，请打开“设置 → 默认主屏幕应用 → 通过 ADB 设置 Home”。使用网络 ADB 即可在电视上启用或停用该服务，无需电脑。默认启动器和其他服务保持不变。
+
+한국어
+Aero TV 1.43. TV 접근성 설정에 ‘Aero · 홈 버튼’이 없으면 설정 → 기본 홈 앱 → ADB로 홈 버튼 설정을 여세요. 네트워크 ADB로 PC 없이 서비스를 켜거나 끌 수 있습니다. 기본 런처와 다른 서비스는 그대로 유지됩니다.
+
+日本語
+Aero TV 1.43。テレビのユーザー補助に「Aero · Home ボタン」がない場合は「設定 → 既定のホームアプリ → ADB で Home を設定」を開いてください。ネットワーク ADB を使い、PC なしでサービスをオン・オフできます。既定のランチャーと他のサービスは変わりません。
+
+Español
+Aero TV 1.43. Si «Aero · botón Home» no aparece en Accesibilidad, abre Ajustes → App de inicio predeterminada → Home por ADB. Con ADB de red puedes activar o desactivar el servicio sin PC. Se conservan el lanzador predeterminado y los demás servicios.
+
+Deutsch
+Aero TV 1.43. Fehlt „Aero · Home-Taste“ in den Bedienungshilfen, öffne Einstellungen → Standard-Startbildschirm → Home über ADB. Mit Netzwerk-ADB kannst du den Dienst ohne PC ein- und ausschalten. Der Standard-Launcher und andere Dienste bleiben erhalten.
+
+Français
+Aero TV 1.43. Si « Aero · bouton Home » manque dans les options d’accessibilité, ouvrez Paramètres → Accueil par défaut → Accueil via ADB. Activez ou désactivez le service sans PC avec ADB réseau. Le lanceur par défaut et les autres services sont conservés.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.43/AeroTV-1.43.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.43) · [Home](DEFAULT-HOME.md)
+
 ## Aero TV 1.42.2 · 2026-12-17
 
 Русский
