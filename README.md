@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.42.1 · 2026-12-17
+
+Русский
+Aero TV 1.42.1. Чтобы сократить задержку пульта по Wi-Fi, Aero запрашивает повышенную производительность Wi-Fi на ТВ, пока страница пульта видна на телефоне. При удержании стрелок и громкости новые повторы ждут ответа ТВ. Обнови страницу пульта после установки.
+
+English
+Aero TV 1.42.1. To reduce remote lag over Wi-Fi, Aero requests faster Wi-Fi on the TV while the phone remote is visible. Held arrows and volume buttons now wait for a reply before repeating. Reload the remote page after installing.
+
+简体中文
+Aero TV 1.42.1。为减少遥控延迟，手机遥控页面可见时，Aero 会请求电视提高 Wi-Fi 性能。长按方向键或音量键时，收到电视响应后才会重复发送指令。安装后请刷新遥控页面。
+
+한국어
+Aero TV 1.42.1. 리모컨 지연을 줄이기 위해 휴대전화에 리모컨 페이지가 표시되는 동안 TV의 Wi-Fi 성능 향상을 요청합니다. 방향 또는 음량 버튼을 길게 누르면 TV 응답을 기다린 후 명령을 반복합니다. 설치 후 리모컨 페이지를 새로고침하세요.
+
+日本語
+Aero TV 1.42.1。遅延を減らすため、スマホにリモコン画面が表示されている間、テレビに Wi-Fi の性能向上を要求します。方向キーや音量ボタンの長押しでは、テレビの応答を待ってから次の操作を送ります。インストール後にリモコンのページを再読み込みしてください。
+
+Español
+Aero TV 1.42.1. Para reducir el retardo del mando, Aero solicita mayor rendimiento del Wi-Fi de la TV mientras el mando está visible en el móvil. Al mantener pulsadas las flechas o el volumen, cada repetición espera la respuesta de la TV. Recarga la página del mando tras instalar.
+
+Deutsch
+Aero TV 1.42.1. Für kürzere Reaktionszeiten fordert Aero mehr WLAN-Leistung am TV an, solange die Fernbedienung auf dem Handy sichtbar ist. Bei gedrückten Pfeil- oder Lautstärketasten wartet jede Wiederholung auf die Antwort des TVs. Lade die Fernbedienungsseite nach der Installation neu.
+
+Français
+Aero TV 1.42.1. Pour réduire le délai de réponse, Aero demande au téléviseur de privilégier les performances Wi-Fi quand la télécommande est visible sur le téléphone. Si vous maintenez une flèche ou une touche de volume, chaque répétition attend la réponse du téléviseur. Rechargez la page de la télécommande après installation.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.42.1/AeroTV-1.42.1.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.42.1) · [Aero Remote](REMOTE-1.42.1.txt)
+
 ## Aero TV 1.42 · 2026-12-17
 
 Русский
