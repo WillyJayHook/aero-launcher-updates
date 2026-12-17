@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.42 · 2026-12-17
+
+Русский
+Aero TV 1.42. Для управления в других приложениях без ПК включи «Aero · пульт» в специальных возможностях ТВ и «Пульт вне Aero» в лаунчере. После перезагрузки Aero повторяет запуск пульта и главного экрана при задержке. Для перехвата Home отдельно включи «Aero · кнопка Home».
+
+English
+Aero TV 1.42. To control other apps without a PC, enable Aero · Remote in TV accessibility settings and Control outside Aero in the launcher. Aero retries remote and Home startup after a reboot. For Home button override, also enable Aero · Home button.
+
+简体中文
+Aero TV 1.42。打开电视无障碍设置中的“Aero · 遥控器”和启动器中的“控制其他应用”，即可无需电脑操控其他应用。电视重启后，若遥控器或主屏幕启动延迟，Aero 会重试。如需接管 Home 按钮，请另行开启“Aero · Home 按钮”。
+
+한국어
+Aero TV 1.42. TV 접근성 설정에서 ‘Aero · 리모컨’을, 런처에서 ‘Aero 외부 제어’를 켜면 PC 없이 다른 앱을 조작할 수 있습니다. TV 재부팅 후 리모컨이나 홈 화면 시작이 지연되면 다시 시도합니다. 홈 버튼을 재정의하려면 ‘Aero · 홈 버튼’도 켜세요.
+
+日本語
+Aero TV 1.42。テレビのユーザー補助で「Aero · リモコン」、ランチャーで「Aero 以外での操作」を有効にすると、PC なしで他のアプリを操作できます。再起動後にリモコンやホーム画面の起動が遅れると再試行します。Home ボタンの切り替えには「Aero · Home ボタン」も有効にしてください。
+
+Español
+Aero TV 1.42. Para controlar otras apps sin PC, activa Aero · Mando en Accesibilidad de la TV y Control fuera de Aero en el lanzador. Tras reiniciar la TV, Aero reintenta iniciar el mando y la pantalla de inicio si se demoran. Para redirigir Home, activa también Aero · botón Home.
+
+Deutsch
+Aero TV 1.42. Aktiviere Aero · Fernbedienung in den Bedienungshilfen des Fernsehers und Steuerung außerhalb von Aero im Launcher, um andere Apps ohne PC zu steuern. Bei Verzögerungen nach dem Neustart versucht Aero erneut, Fernbedienung und Startbildschirm zu starten. Aktiviere für die Umleitung der Home-Taste auch Aero · Home-Taste.
+
+Français
+Aero TV 1.42. Pour piloter les autres applis sans PC, activez Aero · Télécommande dans les options d’accessibilité de la TV et Contrôle hors d’Aero dans le lanceur. Après un redémarrage, Aero réessaie de lancer la télécommande et l’accueil en cas de retard. Pour rediriger Home, activez aussi Aero · bouton Home.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.42/AeroTV-1.42.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.42) · [Aero Remote · Home](REMOTE-1.42.txt) · [ADB](remote-keys.sh)
+
 ## Aero TV 1.41.5 · 2026-12-09
 
 Русский
