@@ -7,6 +7,34 @@
 
 [Скачать последнюю версию](https://github.com/WillyJayHook/aero-launcher-updates/releases/latest)
 
+## Aero TV 1.44 · 2026-12-17
+
+Русский
+В Aero TV 1.44 появились обложки фильмов и сериалов Lift и VoKino в разделе «Для тебя». Если Lift не передаёт рекомендации, Aero показывает подборку из открытого каталога Lift. На этих карточках OK запускает Lift. Для рекомендаций VoKino нужна лента Android TV. OK открывает ссылку из карточки.
+
+English
+Aero TV 1.44 adds movie and series covers for Lift and VoKino in “For you”. If Lift provides no recommendations, Aero shows titles from Lift’s public catalog. Press OK on these cards to launch Lift. VoKino requires an Android TV feed. OK follows the link supplied with the card.
+
+简体中文
+Aero TV 1.44 的“为你推荐”新增 Lift 和 VoKino 电影及剧集封面。如果 Lift 未提供推荐，Aero 会展示 Lift 公开片库中的影片。选中这些卡片并按 OK 即可启动 Lift。VoKino 需要提供 Android TV 推荐频道，按 OK 可打开卡片中的链接。
+
+한국어
+Aero TV 1.44의 ‘추천’에 Lift와 VoKino의 영화 및 시리즈 표지가 추가되었습니다. Lift가 추천을 제공하지 않으면 Lift 공개 카탈로그의 작품이 표시됩니다. 이 카드에서 OK를 누르면 Lift가 실행됩니다. VoKino는 Android TV 추천 채널이 필요하며 OK를 누르면 카드에 담긴 링크가 열립니다.
+
+日本語
+Aero TV 1.44 では「おすすめ」に Lift と VoKino の映画やドラマのカバーが表示されます。Lift からのおすすめがない場合は、Lift の公開カタログから作品を表示します。このカードで OK を押すと Lift が起動します。VoKino には Android TV のおすすめチャンネルが必要です。OK でカードのリンクを開きます。
+
+Español
+Aero TV 1.44 añade carátulas de películas y series de Lift y VoKino en «Para ti». Si Lift no ofrece recomendaciones, Aero muestra su catálogo público. Pulsa OK en esas tarjetas para abrir Lift. VoKino requiere un canal de Android TV. OK abre el enlace de la tarjeta.
+
+Deutsch
+Aero TV 1.44 zeigt unter „Für dich“ Cover von Filmen und Serien aus Lift und VoKino. Liefert Lift keine Empfehlungen, zeigt Aero Titel aus dem öffentlichen Lift-Katalog. OK startet bei diesen Karten Lift. VoKino benötigt einen Android-TV-Kanal. OK öffnet den Link der Karte.
+
+Français
+Aero TV 1.44 ajoute les affiches des films et séries de Lift et VoKino dans « Pour vous ». Si Lift ne propose aucune recommandation, Aero affiche des titres du catalogue public de Lift. Sur ces cartes, OK lance Lift. VoKino nécessite une chaîne Android TV. OK ouvre le lien de la carte.
+
+[APK](https://github.com/WillyJayHook/aero-launcher-updates/releases/download/v1.44/AeroTV-1.44.apk) · [Release](https://github.com/WillyJayHook/aero-launcher-updates/releases/tag/v1.44)
+
 ## Aero TV 1.43.2 · 2026-12-17
 
 Русский
